@@ -1,78 +1,78 @@
 {
- "updated": "2026-12-18T18:33:22.343728+00:00",
+ "updated": "2026-12-18T22:26:41.159747+00:00",
  "count": 250,
  "feeds": [
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=gold+price+OR+XAUUSD+OR+bullion+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 12
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=forex+dollar+euro+yen+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 3
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+inflation+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 11
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=oil+prices+Brent+WTI+OPEC+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=stock+market+S%26P+500+Nasdaq+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 8
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=Sensex+Nifty+stock+market+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 3
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=Dubai+Financial+Market+OR+Abu+Dhabi+stocks+OR+Tadawul+when%3A1d&hl=en-US&gl=US&ceid",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=bitcoin+crypto+market+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 6
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com+markets+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 5
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=site%3Acnbc.com+markets+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 4
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=site%3Afxstreet.com+gold+OR+forex+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 7
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=site%3Akitco.com+gold+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": true,
-   "new": 8
+   "ok": false,
+   "err": "HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "CNBC",
@@ -84,13 +84,13 @@
    "feed": "MarketWatch",
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "ok": true,
-   "new": 0
+   "new": 2
   },
   {
    "feed": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
    "ok": true,
-   "new": 6
+   "new": 9
   },
   {
    "feed": "Moneycontrol",
@@ -108,7 +108,7 @@
    "feed": "Investing.com",
    "url": "https://www.investing.com/rss/news_1.rss",
    "ok": true,
-   "new": 2
+   "new": 4
   },
   {
    "feed": "Investing.com",
@@ -118,6 +118,57 @@
   }
  ],
  "items": [
+  {
+   "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "t": "2026-12-18T21:47:00+00:00",
+   "tags": [
+    "nasdaq"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "US stocks rise for third day but Micron stalls chip rally",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+   "src": "Economic Times",
+   "t": "2026-12-18T21:17:41+00:00",
+   "tags": [
+    "spx"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "t": "2026-12-18T20:47:00+00:00",
+   "tags": [
+    "spx"
+   ],
+   "tone": "bearish"
+  },
+  {
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "src": "CNBC",
+   "t": "2026-12-18T19:58:58+00:00",
+   "tags": [
+    "nasdaq",
+    "btc"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "src": "CNBC",
+   "t": "2026-12-18T19:31:31+00:00",
+   "tags": [
+    "nasdaq"
+   ],
+   "tone": "neutral"
+  },
   {
    "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19jNEFIZ1dDZVoyWEt1Mm1kRjlkaVVDUmR3THZ1M2VsaTVVMXBRaXpsTVg3U3A1S1l1TkNVbTZVOXk1RzRQSUlycUhNcDdmbS0wWDduTGU5Q1gwTDk0elBZRTc4czQzT2ZjbEpfQmIyQU5kM1hxNFpFZmFCMVVqVzZxUkk3X1lXcnVYdFVkUnFZZExCMHRQUHpJR0pqZkxkektXVlR1WEVpcEdpNjFoT3lWVzBjejBJcUNRWWJR?oc=5",
@@ -2638,57 +2689,6 @@
     "silver"
    ],
    "tone": "bullish"
-  },
-  {
-   "title": "Europe’s aluminum industry urges LME to investigate whether traders are behind squeeze",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS19Na2FLWDI2bjhiVzF6WVJXMjE3c1hocU5nT1BIUklrbzA5R0xieGdEZ0w5azZMZUhIdS1fLUJBbTZsSThhNjJUOVZHUlNZd29RNmtqd01GY2cyb1ptM3dKWUVCQWdFTkRkc3pReXNQcWZzVTNiMkEzdU0wTWUteXZpT0ltcXNNblBzR3YyOHRzTW1FdmpZaHdIMUhQZFpoVlZTazFaeTVYMko1c29GZWRwX3Jxb2RielE?oc=5",
-   "src": "Kitco",
-   "t": "2026-12-17T18:18:44+00:00",
-   "tags": [
-    "btc"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGdrTlk1Q0E1dDFEdzR0Mi1YQ3MyUU1OQmltV2p3aEhvdW9MR2lQWDVHQTVWTHNnNktxWmFWV2xMQTdTdS1Fc1plc20tbk5lUDhuSTB5aV9BN2Y0R0VVWTd0MWRJdlJkZXNSNlFRNXlDX1QxVnV2Uk9uLWRSVTIybDlWMDJaRXdhRWZrdjF5QnFyc2I3ZEk5cUFpcGI2ZS1SMFZDMURtclFmQy16eWpuYWwwbjIwdw?oc=5",
-   "src": "Benzinga",
-   "t": "2026-12-17T18:10:58+00:00",
-   "tags": [
-    "spx",
-    "nasdaq"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "TAG: Dow Jones Industrial Average futures",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tQ1RZMi01NHBiOGFBdHd0NFNKMUVJQUh1UVJ1Y004eDFBME5OcjVEampTT1VOblBWX05saHBzWEFIT3pXSllRWHBxdDNienhCZ2xING1rM28xWERUZDFmNFBZbHlxUmpBTXA4Y1Nuc2U3TS0xTmc?oc=5",
-   "src": "Kitco",
-   "t": "2026-12-17T18:10:16+00:00",
-   "tags": [
-    "spx"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Fed officials united on inflation fight, but keeping rate view cards close",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1ZpeU85M19uY1BoYWVralpDdFpsNzJKQWZsTlJyUDFMdHB6dTNISzNOWkdCSHFSWUlFcU5QcUN1VFVONzZQblprTGVBdkxuTnBFcWJkUkplUVhXTHZjemo2N0hHQlBfZXZtZTJPSndBcXdHMlBWV1cydXJOWWt3VGdnYUN2dk1FeTJ1bENxOC10UzlpQ2FSNW9iQ0d5Z0k2cks2RnoxZ2lnS3lhV2xBN0t1RjJkVURk?oc=5",
-   "src": "Kitco",
-   "t": "2026-12-17T18:08:56+00:00",
-   "tags": [
-    "macro"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Fed’s Beth Hammack signals more rate hikes in 2027 as inflation risks persist; Goolsbee flags AI spending",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNWmtiOVFmdk5fRUNFcGhCcThVdktYT1R1SG1tdG9BR3pYR2N5Wlg0RFN5cTRMOGZHX3BLVEUzYWl4MUM0VzBsQUtoR2NrbGR6Z29SeC1pSGV2dlRHWUUxTzBNdXdFdmxEeDdjMmhOeVZOTjBucVZnQnlLZEQwclV6NkRSR1hTMm8wMEgtenotb2htekQwT0d1b0pwSGZsSXVfel9tN2lrSUpxSUl6NUxHb2VhUDk3OE10eUtVSXRCNzh3cmEzM2Y1bHZLVlQ1SjktVGtsTUtXY3VZTGJJa1d2SVp0OFNUVWQ2aHZUQmlPb0VqR0NnS2FncW5YVVU5dlJTVmxWV3B3ZVZYcFhFYnVROFJlUlRTa3RqNE9vSFln0gGjAkFVX3lxTE0wYUdnZllPbXZhV0dUR1NDWG5NU2hnT29LM2lBbW5pRUw2V2FnOW9BYlg4dDRLWjBYRmNGWXFXeUxMT3RuSV9MM19HOExNTThqS0hubEVlZVdkN1U3bmM3NFVNZ2M3VmFCN3I2TldTQ2hxTEF1UTNnTUZUMG5pM1F0OEJYeF9UM3hUWWN2YmRoNWV0SENmLXpTeFpnZkViV3RHR2pWRTVLV29DRzctLUc0Z1J2Um1KeFdDRF95NzNVSmpfN0dRM240ZHNINE1Ua1preFRvbm80bXgxazF3UnVnRnlQSE42d213Y3VPeFlkVGMtclZHRGdWUk83Y18tS2I1Ym11eXBPd1NiRHQwbGZFVDFHazlBNy13aXQyS0wyOXAyWQ?oc=5",
-   "src": "The Economic Times",
-   "t": "2026-12-17T18:06:57+00:00",
-   "tags": [
-    "macro"
-   ],
-   "tone": "neutral"
   }
  ]
 }
