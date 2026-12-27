@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-27T08:01:57.783434+00:00",
+ "updated": "2026-12-27T15:17:15.971647+00:00",
  "count": 250,
  "feeds": [
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=gold+price+OR+XAUUSD+OR+bullion+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "new": 4
+   "new": 8
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=forex+dollar+euro+yen+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+inflation+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "new": 1
+   "new": 2
   },
   {
    "feed": "Google News",
@@ -30,25 +30,25 @@
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=stock+market+S%26P+500+Nasdaq+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "new": 2
+   "new": 3
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=Sensex+Nifty+stock+market+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 7
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=Dubai+Financial+Market+OR+Abu+Dhabi+stocks+OR+Tadawul+when%3A1d&hl=en-US&gl=US&ceid",
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 0
   },
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=bitcoin+crypto+market+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "new": 2
+   "new": 3
   },
   {
    "feed": "Google News",
@@ -71,8 +71,8 @@
   {
    "feed": "Google News",
    "url": "https://news.google.com/rss/search?q=site%3Akitco.com+gold+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 0
   },
   {
    "feed": "CNBC",
@@ -84,7 +84,7 @@
    "feed": "MarketWatch",
    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "feed": "Economic Times",
@@ -119,6 +119,211 @@
  ],
  "items": [
   {
+   "title": "Gold Has Gone Years Without a New High Before. What That Would Mean for a Retiree Drawing Down Savings",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOGszcUhaczJibGZxYnYxVDJqZmdZYkxwM2pEMVV0ZkE4VDk2b3NSQ1dhbWxLTVdHR3U0cWpvMUI5T1RiTy15NTQ2Z2t3UWM4RXBwSXpVUEVjeTIzOGw0MnI1VUJBdTBvR2JhemlweFVab2RSU2VzbTRkRDRwRFRHSlhPMy1pNlNJVWQyMVBpeVR6eVdoX01vSkUya3JENko2R3RFcUdHQ0hMRlV1LVJ3ZU1WM2dCc3o2dmVqTlo5M2pXODhMMkltaHgtTTRCdHFxbjJnTF9BNGM5SUJlaExDLV8yYzFjMTQ?oc=5",
+   "src": "24/7 Wall St.",
+   "t": "2026-12-27T15:00:00+00:00",
+   "tags": [
+    "gold"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold price prediction: Bullion experts project rates for New Year, 2027",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3B3b2d4TzJrOEowYnNHdUxhZTF0NHNpQnVENG5fRWtVV1pLM3hwN1o0U2J3Nm81UjZlNk9idkFpRG5Ja0xaU3NyMFgtTXZVWGk3cnhOUHc0cVJMYjBqNnVOeUtXczB1ZUZGcGtJTVBINFdvUG96Zm5OUndUWDZtY0M5X3pUSTNwZDdSX1JaUWxrZTdIUmpmbUl2aDhYd2txNExxcjRCRDViMGpybkZpcHFXbWxBYm92M0FxWVd4OElaQk1NN1hDaDhZSXBTcWhCVzZLcdIB2gFBVV95cUxPOENidWVLX3RyWk9tLUFXZnNQdGl3LW93X3llOWd5aURUZThGOVRVWEl4WkhlQlJJOVl3VFVveXF3UTBaNnhueXpVNk55SzJ6UldDS09jZWhBbFp2VTN1WWljWm1temlQSlBPbG5KWXl0LXdpOXl4WmhveEJuM3lCc2I1bGlXbW9lMnd1ZU5rNlZ4WlVQaVYtbDJFSlpWQk14bGhleHl2MDVTVnRndUlRNkU1MkFxU0thUGpCNVdEXzVLQ016T3o2SkFnWFloMmVpMi16REN1U2JKQQ?oc=5",
+   "src": "The Economic Times",
+   "t": "2026-12-27T14:30:37+00:00",
+   "tags": [
+    "gold"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Her parents gave her 10 gold coins for her 1999 wedding. They're now worth about $36,500, 14 times what th",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOLVZxbVR1ellTeG96aEJwVTBXREFsemNObUxDdFNnbV9Pb3NIamFrY1M0Y0xBVUhGSlg3ZnV3VjNhRWJFUTFFSDBHc3pqTXFIQWZuSjdPc0x1eC1vMWd2dk5TYmNReFV3WERuMWZPaC03bE0tTHFFTmMyS2FRWElnamhhVWI5SU9BMXNrLWNpeGRUSWdIeWRmTEdKM0pJNlVHb0t3UUpDYTkxRVRpNmJGLWhpOUZtaGJWcmYzWGYwblZOS0pqSGwzNnN5OFJ3QzBBQ3RNbHlmMTg4MjlkR1htV1hYUkV5RWZEMEhEa0YtQjhjYmZZN1p1Uk5aOE41WHJtSVdLdtIBigJBVV95cUxOdEdlOUxwSDVRLTJKNWYzWW5fS0RXc2Uxa3NwWDFneXFiXzhzeDdJaUw0dmNGTHJMRjZQQUQ4YmhVenl4VXdWcDg4c0ZoZGtNaGxrNXJZVlZaQUNxWEJzVmpKLXFqdkQ0V2E1VF9xS21icFV5OEFjWWFmZkhPY0Jhcm1NOVpDRkl0TWNRaVpJa3NSeWVabjFqV0t6b19PUFRiYmlydC0tWk54SzFFTzJQc1BtcGxJRW1YZjNMY2NuRFZHVkJFdW8zN0RZUnp6NlpvLUJkUnZ5TmpYLW1KVGxqaHM2S3lNRmVsUjFlSmFvZm9XWmhnellxa3pranFiR1FWdXpLaVdiWDZkQQ?oc=5",
+   "src": "The Economic Times",
+   "t": "2026-12-27T14:29:25+00:00",
+   "tags": [
+    "gold"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHpGLUstNzMxZnVwNnZDOUZGSkxBLTRfMk8xVW9iWUVqMlBjQzVXUXZRU2VyY0duOUJGeDItaDNmNjJuUGFGOTd0T3NkeVBOV3FFOWJzeU5EZnVsMC1wbXB0VDBXYlotZEFVajU2SHVGcVRuaXk0dEY2Q2ZNd0M3QWlRa3A3a0VlSkQySXVyM2tuTnhkVVRCODRweG5LRVpqVEVab0tYTXViVVh6YW1FQUFKcHRrWWt1LUprcWtDM0YxNjg2amdvLTctNWltZ9IB0wFBVV95cUxOdFd5MzN3ZjBhTE5oTVVLdDUtZ1UwS3N2YXFNd3lXaV95WldHOUg5aGs2cnlXU0E1MGREa3ZpdlBXRXZMcmgwX2VDekVqcllrY3labkRwWWpMX3Z4bFIwUzRqMzRwUUZBdFdwVkQtbmNRU3lqaE1SSG9UejA0UXFaZmRXNjNMeWwxNlh3Y1c2TzVzVkJhR01vMjZPcXZtRTlCTEt1NGNNdXI0WW5Fd3N3Y1pfQmcxeE1wOEhJWU1LRTJIV2M2d0dLdWV2NUxZaHlzUEpr?oc=5",
+   "src": "Livemint",
+   "t": "2026-12-27T14:01:16+00:00",
+   "tags": [
+    "macro"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "t": "2026-12-27T14:00:00+00:00",
+   "tags": [
+    "spx"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next year",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTnJ0NHRfUjdXandGUVN4U0dkSFUxSmhZeTZPTmJleGFsbWhFeVZmQ1JfYld5RV90ajRxNV8yT21FdmtPdEtyV0kwX3pMQ3dqZnlPUzcxNFNTTjBvZ0UyMHRhUzhQRWdyRTRnZDFnR1AxcDZVbjljcXpxbFhKNlQ0MVExcjh5WEZpV0hicmVWLW5mUElaWUdmWmxIUVhfX2RFRjlWbTdXS2V4by1ycmxFMkt2aUNCOF9IRWNOc01FOXRYY3ZmdHI5V0k4dHJrdEpySEZ5VHFTcS1yV2U0OGwtMlBJS3Zud0lQdzJPeUluclRlNFRWY1hmUm9XcHFEZEwtcE04OHZB?oc=5",
+   "src": "Livemint",
+   "t": "2026-12-27T13:54:44+00:00",
+   "tags": [
+    "gold",
+    "silver",
+    "spx"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnRCeVBKUUptRE5YNmNIaVAxUm1ScndvaWdNbWxlYWNEaVpieUZNMnM3RC0tZmlfY21wS0Q3VHZ3ZWZBMnUtVEdTNGN6RlVLQ012dGliNFVaZEt3d2d2c2dLZ1NDN3FLVlZuSGQyWkFQNGw5ZkhUQlBmeWxMQWlnZEJ5cTFYV0p3b0t5Z0l0MDNUaW9ScXVDV0dlUkY?oc=5",
+   "src": "Benzinga",
+   "t": "2026-12-27T13:50:11+00:00",
+   "tags": [
+    "btc"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+   "src": "Livemint",
+   "t": "2026-12-27T13:40:50+00:00",
+   "tags": [
+    "spx"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold At Rs 1.53 Lakh? Why The Yellow Metal Remains Top Hedge Bet For Your Portfolio In 2027",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWZNV01PUm0yZmVNUjhQN2FhSXZZU2xkQnE2NkwwMl95RG9pdVJaZ2RRRDdtVGcxSTNMYmdLVkpVaEtxbWEzcTlOb1RHMjZWYlFNRkZzXzB1NFpxckpIcEd2NzJabGFTaGp6d2Zud1RBOU9yTjZpZTNFekhwalVJV2w1LW9sQU9FYXNLQUYybzRwYmlSRDN2Q3p5TlNiMURHamZaTG13YmE3Rkl2eDFvdFJxQTZHaks4TjVpNDg3WDFPa1FHRV9iYWZVSF9uNDTSAdcBQVVfeXFMTjZicjFsOFd2eVlPVjRyQmZqY1pzRE85UGZsMk54cER3X2o3ekZuNjNuWTRFSS1sWHZpOG1aWFRhYlRLUWlITmROTkJjSHdnaHR1V2hnMnBha0Q3TEk1ZHFENUdhdTVSbU14aDYzMEFyUTduVEJ0QjZMU3ZXeTBiNE5LQml6Qkx5bjF0VFVfZzVVU0puY3YzVFliRGZ0M1NCSGNldkZyeV9DcWlvb3hVeWhSWVJzZnpnVFM1alNsazA5V29CY2Y2bTFqd2RiTDZ2cC1XS0h4NW8?oc=5",
+   "src": "NDTV Profit",
+   "t": "2026-12-27T13:27:29+00:00",
+   "tags": [
+    "gold"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold forecast: XAU/USD undermined by US dollar strength",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGl0am9PTnU5R2EyaGRnTlNvQjhaUDdkZGgxMjJyM0dWRUtjWlpSNVA4MzViT0ZtMjdoYlV5ampQbHNFY3BVVVJnX2g5M0Jla2c2YzZqcEdIbl9yU2ctNGdjbXFlSXZrV3lCSjd2eVN6Q0ZGNjNKX0R4TWF3MXlPRHV2ODZTZ0FhVXNWajdnazFjdC0wdDF1WU40Yldwa2s?oc=5",
+   "src": "Forex.com",
+   "t": "2026-12-27T13:11:56+00:00",
+   "tags": [
+    "gold"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Nvidia stock price prediction: China, Donald Trump hold key for Jensen Huang-led company",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT3FKdFZBaGJVODZfakY3aXpiVGgwR0hhX3hYa3JUaHlNRjZ5OGk5RDY0ZG5LU0pXYVZhdjVlY2lEYWtMRlFZZllvVkNPa2puSllXTlBnQUk0M1VlMHQ4R3lOb3pIc0JqREtLWnVEWGVZb0JRVTloa2hJV2FhcVRpNThhY2REdWlab0FBMDhPa1hvQ1J3Vk9XdjVHSTJOWk9zN2dBWnBValBHQS1Jd2hTc1kzWTlhM1BGbzBxN203dTFvcnpzQ2l3VldpZUV3QS1WS1RyUVJORU92NUxYbFM5VGNiaWtTV2FJbWRR0gHwAUFVX3lxTFBsVmRZNmpRaldVYkVna2s5X2FRZ2FiMUx6QlVFSGk0VlZWOTFvNTdZYlVsOU5kbklsbnBPbDVoa3VHUm5FTUNLUGMyN1dCQ1JOWTdhV0FvaFBZNGczM0x1XzhyemZhaVI1MVpUMmhsRF9SbHhEZmdOY1g4VXE1c29yTVVJY0VqOElOWmJXbXdJczdKM011SXVvNEFWbmx0dndXcGdjbTl1Zm5oWmJMSHRfQUNMOGlKOUxoVnRwTExzY1duZ0x3SzBqWUFRVmdzeEZDc1hSM211Ny1Wb1dBa1NQLTlzZl9XX3g4S2VlMERTVw?oc=5",
+   "src": "The Economic Times",
+   "t": "2026-12-27T13:11:11+00:00",
+   "tags": [
+    "nasdaq"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXlPMWp5MENzRXRIUjAzQzF0TnA3alFzY0V0UHVsdWRPbE5ILWgtdU9BWUZBcHN2MXVTdlVFeWVMT3lTMWVHWDk2Z2drMm81V2pOdm1Rek1LSzExdmFoREZuVWVJb1hqQkFTdFRES2oxdl8wNFRyQWpad0R4Q1U0TWE5a0tRY0tYR2tUVEZDeHJiaktXWnlQZTh4T2hOWk9Vb0lVTjNfT3lxVGtUUmNuTXdYWi0ySTZGY3h6LW14ZWxpX0pQMUFQaWFfa1EyX29UTTd2d3RmaGhvYV9JTFlXcEtMeGJCRU0?oc=5",
+   "src": "24/7 Wall St.",
+   "t": "2026-12-27T13:01:00+00:00",
+   "tags": [
+    "btc"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Why Wall Street’s Gold Prediction Went Wrong in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjVZRElFZFVESGRvcGVQZ242eHAyVGtSMjJtZWFEZGtOTExPdUhiLWkwWGtmMzFQU19tNFI2RnBPeGpobFhRZUJfTElOYjlhNm10X0x6c2RCalZVeDNYNlljX0RfS1pBU095RU9obThaTDIwcURpaFlFeWNVZkVicnZVZ3E2dndJc0cxNkdqck5yUnFvZDJqNkxmTTZXT0NVcWVF?oc=5",
+   "src": "Yahoo Finance",
+   "t": "2026-12-27T12:11:34+00:00",
+   "tags": [
+    "gold",
+    "spx"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGMxR0FXeXR3YW9fWWluMjNGcUJJcjVVQ1NmYlpzb3lTWTljeGZveERvNXFuQThzVjZuQmgtU0JtVWtuSDRTWDhEUFQ3ZjBnSkpqTGFnVzE4VkhKZnV6WERFTjJucEota1lmZXh6YzVOQ1pLd044ZWJNZWRVckpTREhRQ29WZTVYbEtVcDZwak9kWEpvUVJEWEU2WmlfdGpHdFBlUUxSTU8wUWRsekFlQ2NtYjNCZkNwdExONERrVXU4LW1SbXFJWDNha0JPU0NTbGJyd0V1WU9yeUdyd0gxWk9ta2s3ejI2bkp1X3B5QkZOMG1Qa3oxTkhEUDBsNHgxQUZDekdtYWZhQdIBjwJBVV95cUxPSGtTRXZqWF9GWjcwZENrNWNqVENJb0lsVElsQXdUT1JyVlBtSlhTMEgxWXhKbHlFR1o4aTV4NmwwZENWaXlWVVNNdk1CUFZtdWMxM2RtYjVTOGFsbUVmNnBDdVJES1JhQ2d3Uk9VS05sMTNyOXJIN3IyVHo5cG1iWHhOYUt1LTBxRUlMQUdDZHh1dFRzZ1kyYWZRdDNEZ0dScjI0R183cWFNY0ZsaTNXZlhYTWwwbko3REV6N01jaVRxWXVramo5M1R6a29YVmRRV3lSbjRVZ0gzSTRWNkJzb2tmYXU4cnZvSDVMbUwwd3pLRWlpdkFYTmh6dDQ3WDhqM0JwZklkaE9uaWp0ZFkw?oc=5",
+   "src": "Livemint",
+   "t": "2026-12-27T11:48:23+00:00",
+   "tags": [
+    "gold"
+   ],
+   "tone": "bearish"
+  },
+  {
+   "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSUR0NnRLdDBSU0lhdVV0S0xoR0xZRVhidlhGbWVYdnQ4Nlh2RjRtaXR0eFV0c0l5VFFUNkpJaTlxc2k4Qm5wcHc5QkNqNFJJQ0NzYjdQcjVjejloU2gtRy1tYVJIS2Z5OE9CWEFtUGJHTURDX0g4enZyZFBEMzlpQWZCa3dQNE0ydzl4TXQ1dE1fdGxPbGRhMzJOX05kT1JyRzFfYnZHRm54TlRzcVBfME8wUGxRdFdHUXR1TjdpVmU3ZGdkdzY2WTB6NFBrV1prXzdDeUFDNHpabXpIdTZqVW1jSlZKdjRzdkRQWVRpUm5peE9GOVhvUEd3dmZGOURiUjdVaV9n0gGLAkFVX3lxTE5CczM2MU43cGRLclJZZHY2Nk5WY1FYVGxFOE9tQnFiYXp4NlR2bGQ1WFVpOUYzYnBCdllTaEVBSDRGak1BOEctZXU2cnFxT3NBM1l2Q1R2NU9KR25CRG9wZDFXZlJCS1kyZDFtMDYwa2FjblhnMm5Ib2EyUVN3LWh1Sk82NXNpYmFTVS1RdjNpY2FpU29odXgxVXN1YzdSMG9VS2x3dEdiOEZCTXQ0Q01UUDNoSm5fQXlhRHlITHV4eVphNC1nNVNqMVEtVzZsQ2I1b2FBNWJTQXJmcVZTR1g2RndLaEdWcFlTSVVWeDRNUUJjaEdoTGRZbk5YTzBSaHNNNHRwYVBHOS01Zw?oc=5",
+   "src": "Livemint",
+   "t": "2026-12-27T11:09:56+00:00",
+   "tags": [
+    "oil",
+    "macro"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHJIUjN3M0FRLVUtOHVuQWkzbkxfWGpBZjhuc05SdlptdnZNdlVkTXpNUS02TTRDcE9RNGNEamw5SF9MSWc3RnFjblE1VzJTMFg0Zy1IRWJCY01GZ2xtRWVpRkVVYkVsNmV3RllLYzBiaDdGekhuZVc0UjFObjM4MDZVZVExUQ?oc=5",
+   "src": "Nasdaq",
+   "t": "2026-12-27T10:45:00+00:00",
+   "tags": [
+    "spx"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Stock Markets This Week: Oil Prices, Foreign Investors' Trading Activity, IIP Data Likely Drivers, Say Analysts",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUZNZUtMMEJMRUNranJNTG15c0RLeUozQXE4OVNTbXFNV1VFN3Q5emt6aS1KSVdRUDNpMEZZX0NBNWt1SXI0YkVaUGRPbHRfMXNCdlBydzlBRWZmZU5NRUxaSUJUWC1MbWNOeDN1ZEx4UGF4Q3lIQ1dWME5PVUxoVzBhQ1hWMnVBRmUtVk1vUk5mNVJWWmt4SUl0RHo0cHB5UzdldkdEZ2QxQnZkVnVmRUFIU0NIQ3FUT0F6ODBfZngzZ2lhZ3ZlNS1jLXdpcU85NWZvQzR0Yk9mYV9WNW5QdTZYbXHSAewBQVVfeXFMUEFQQWJrWlF4WWFVNmZoc2hZMVp1VnVfQzBPWXVQNE0za3g0SkZjbFNKUTlEcklZTUJHdExFcHM4RTZDR1RFSUNDNWdDSGtGVm5DZ252c2lFSmNaLXRGcm53QXA2aVhtVVBFQU1ENmlUd1JFOGptX1FFc2dKbF9nMW5wbHVTdi1CbHpaaTJiNWF2N2JyZmIyUEpNdUV0WEV1aW4tY1FWQ3pva3ZqVzJ5eGdNSEVuWUdnRm5UTDFEdjZ1WXBsOW1PTWF6Ry1YVGNmWmowcWJKVkM5NTZ0c2d0RzRTc1ZsaGNaem0xNkI?oc=5",
+   "src": "NDTV Profit",
+   "t": "2026-12-27T09:22:23+00:00",
+   "tags": [
+    "oil"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Japanese Yen Forecast 2027: Fed Hikes Could Push USD/JPY to 175",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDNfVXQyRDVQM1VxUENhdDRGNU9PWURjX3QzNmVCZHZzUk5XQnQ0U0hLbTRvZU5ndXE1ekctdjY3YWRhaDlvcEEtSWEyR1ozMmFBRWd4bjBNdjlzZXRJSnVpMmg1RzkxSjJuaVUxZE5XRkU2U0YxN1JJTnhjckpVMlhHVXRrNHpIQndLQ1I1MzdvOU1MbDJncHJhUmdpdUszUTFwVUdaX2NKS1ptM2NFVkpDQQ?oc=5",
+   "src": "FXEmpire",
+   "t": "2026-12-27T09:10:48+00:00",
+   "tags": [
+    "usdjpy",
+    "macro"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+   "src": "Economic Times",
+   "t": "2026-12-27T08:46:22+00:00",
+   "tags": [
+    "nifty"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "From 'raining gold coins' to Blue Peter - man relives finding treasure as a boy",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84d21qM2pVeVVqRHNLaW56VlgyT3NZUkRVSVE1VlBRZF9zNHJXeVlGMTVpS3dzYTNBVWZJaVE5N2N5NVZIc0EyVFFtTlR0a2dLUVFHM18xQ1JsS1k?oc=5",
+   "src": "BBC",
+   "t": "2026-12-27T07:09:49+00:00",
+   "tags": [
+    "gold"
+   ],
+   "tone": "neutral"
+  },
+  {
    "title": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In?",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1EwT3JuMlNobFhLYVBtdktYcXltN3Fma2syMHd3UE43Sk9BUGdTaHRrUUZBNnpuQ2RpRHBodXB5ZFd1aUk1M3o5RGlMaHJ1ajA4N0JUNVBndzVEVWFPc0tPdmwxYW5CYzc4RlU2REhUS1hSN3BoUVdGNlAxXzdvbnZzTXNtV0ZIU1FyYWI2Z0w2WGt0X0lPQnYyUVE3UnFlOEhBT0FCUnROUk9uR2tKc2czaDJXV2Y4alJsVlQ2UE5ncll0UlJPNlZYZTPSAdQBQVVfeXFMTXQ1Y2IxQkd6MFU4emJrQzM5TUNmTkxFYlhXNWRBTzJDS19TU0VNOEZQSDlra3A2c1l5WUVMWWxka2l0bnhVVUlWdk9NSWlac1o3Y0dpa3NtWXh0eTdnMkVrdDctZDRaTllQd1pWV0R5UXBvelZla1pabGZlTzBTUzlQMWk3aWZMZGZiQzZmb2FxWkZiMG5CQmFyNUdha0Y0cUlpOFZFVG9MdnNJdGkxRU1fc2tjWlk1Q2RuZXdaTUV6TGhyT1VKYVZldklvc2ZTRURmWnA?oc=5",
    "src": "NDTV Profit",
@@ -135,6 +340,26 @@
    "t": "2026-12-27T06:50:52+00:00",
    "tags": [
     "gold"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Coinbase hit by Christmas Day hack, flags $86 million in crypto withdrawals",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHF2UVVSQjd4M3BQWHJ5TklFcGdlVEdUaWVsWm1RdGJhazlVaXdJTGI4cTRYTkp4dU1XZGZrUWlrLS0xN2R0aDNVYUoyZWNIbFNNbXhMT3NFd2ZoQlA0ZUZ4cjNOVWVsYUNpUlVkblNwTEVKOEZOOE5kM2t4emN3ZEFVMk9yTlhfNk43SFNKdjBYcC1ndmRhQ2dCckxNUEo3RVpCU25qTkNOTmUzNjV6cVZTMC1LTlJXNDNrM1lnbTBkVU9vR05BUnJpc1FVbERXckpzb0Vzb0dESWswNnlPOGdWdVQ3eXB5QnpGWWxqNDkxZ0Js0gH6AUFVX3lxTFBZLUY0UjJGUG1SZVpZRVdGSFdfbXJJV1BmbXh4OUw0YkZneVBVSXR3NU94RjNfUGV0azhWYm1xWEJLTUpEWS1PVGZubEVZb0pKY3FHVUtNdUdieW1FS0IyMlpPdWtNcDFpTkJIZkg2Wk5vbjRiYzlTWVlKdUVGR3NwZk5CWjBQTXBieW5ma2JocG5sbzBnSTlfdDBDLU9fdHQtU0MzXzVWMk9ENzVHQkdYTmZQMDVJSWtYMmxmLWtOODQzWVpVTkl4b05pZXd1cGFkeXd5bUZaT01qUG9ZWVRpMkxnTzNKV3ljUjEzQm84SWJhLVY1a2tGelE?oc=5",
+   "src": "The Economic Times",
+   "t": "2026-12-27T06:09:11+00:00",
+   "tags": [
+    "btc"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Oil prices, foreign investors' trading activity may drive markets this week",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUFqd1ZXZF80bXZOdDJZRl9URUNpcmdzcDQxMnJUN0cySFhqN0JaMjhqRzdvR3N6NlZBenFta1YxVUtDOE1YNDJLaWlJRDNLX3ItYUIxX2xNcGZPZnctVmlJMzNWSzNUN3lWeEJHaFRPZ1J2OHItNkVZbEJnUVpiZTk3MUJScU9ocVFOekplekZyQXpER1g2bTFFYzhRNjhzMHFBVXhNY3R1NEJJOXlPUXpfRmdkeWJvNmJjUHlsT0xnUExLbGNWTG9LeUpxRDBtbFFsMDRMb9IB3AFBVV95cUxORzB5VEM3WVNYSjFuWnRvV0M3cTR5akVDQnkwRUtWTi05eWlVQmxnT0FvenEtdU1FUlBycjRSV2lyRG50SThxVE55elFzSlBoaFFVTTRnMWNUd2N6ZENOYXFFbERFWWZ5R3Z4UzRFMEt0R3hwMlBoMjllVVpHVTE3aUpOOUt5a29hVmRseGpQdEVyV3lFZS0wTk0zQ2RyTlJyaXJlTU9aaHJnZy02WXdFTUdHVXNwLUREa1R2QTB5Yi1UUDBxZUV2Um1hRTEyUlNoYjgzSUVjNnpDZWV4?oc=5",
+   "src": "Business Standard",
+   "t": "2026-12-27T05:39:15+00:00",
+   "tags": [
+    "oil"
    ],
    "tone": "neutral"
   },
@@ -156,6 +381,46 @@
    "t": "2026-12-27T04:59:00+00:00",
    "tags": [
     "nasdaq"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMjgtZnZNX0pUSVN2aExHeTFHOWlOT2h6NFViV2hjYUNUaVJUcjdxdTd1dDdzQ3puUGVEVUJxMkNvdXNTMUFialg3ZUVKMzdkb0Z5YTVPWVlEeEpnVFJuN3M1eThkNlBlS2xXVGVHMkhweFlwQVVtclRsb0dhN3RfdDBISkdObVZMM2VtZDJQM2hxTHgzOWt1YV9zQzJWcXA3RVhENnh1RHYzRXEzRXhhbGlINEJxdzdOLVRyd3djal85cnBXMHl6aUpFeVlXWXNoMXJXZHJhNHN6N0JUVUlLLTI3SXdaVHZNb1lrWWtaR3fSAfYBQVVfeXFMUFREa0MwT3pRSHQ2M20tVXlFVW1Qdm4yRmxoWEcwTmVOSk9SZEMxNDJoeXNLaDNRVExXenZfaTd3Yzd2Z1BteFBzUDFrdlNPam53YXZGYko0dEp6Y0hib0ZFdWFhZDFHaGduOV9sWERQd2swdXdnNUNyWGZrYU14dEVYcEFDcWFPRUo2X2xuVTdMd2lGQllzSzJFTXBEakFadnMwbGF0RGFUcW5EQktwdUZmcHJwVXZJaWRfcC1KR3V1cWwzc3hNam1xUlRpaVM4VkhRemhzMm5xU2ZIMUlWSDJCTHlTSGx3X2pDTGtsWURVeHBYRVN3?oc=5",
+   "src": "The Economic Times",
+   "t": "2026-12-27T04:05:11+00:00",
+   "tags": [
+    "nifty"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with reco",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPb3FjZ201a0EtNTFLWlpvWmR4ZjVRNTZQRUJad1hUNnVXVUNpeU0xeUoxRVFQSEpJcjhhQ3pIeExuZ2Y1MTBLVXI5QTM4Sk1WenRHTzAtOFhEVTExVC1vbVFkd19iR25oMTNQODNtMW8xNFR5XzR0a1k5ZWJzX2FDbTJlREZ4TkFtaHJINGZtbHB5MjV6bThfWXFhSTFoeG14RlQ5Slp2YTRhaXpDTVdTMGcwRDUwTjlNbkp6Zm11eWczNThEb3c4Tm1Ec0xXcGFfSmQyYm5YeHUya3Fkd3lCU1FMQXNvRkxHNzlsVGJXdlRucWVDenZLS1YtZmdnSFctbG9qLV9FUFJkUE42MVl3WVRzc2o3Y1doeC03c3BiZWZBd2pFeUg3RWsyV1IzYVc0cFHSAbcCQVVfeXFMTUxBWldBUWQyU3RnRngwd2ZZWklNTjRlSEVKR2djbDRGWnlfWTJMa2F1VDVHMEpUSFNRRTV1TVBOc0VIai1hOHhnX1YwMmR4SXZ6REFxNjVkeEgzczEwSGFtclp1LWNGSlVTTlBHaTUtTFROZWlwZENSWkRfVGs0bDNrSVVVTi1OZ1B3UG1kQVpwbVNRLVB6M0RBRnBJc3lqbmZyNmZIaEFaM1FUN1hWM2dZMGFINDFlYXl2Q2J0Z1N6UjZZTkptNXFXdHR4ZWxFNk9Yb2x3OVlsVzlLT0o0R3BJcXp6dGtXM3lhZEc1THV5RGM3OXhMYUF2TmY3cEJkWXd6eXNydldvNGVNOHJFZWF3WWphZDlEVElDMF9NOUZtTnNJSG1TWEU0RmFNYlZMeU1rQlNhQkE?oc=5",
+   "src": "The Economic Times",
+   "t": "2026-12-27T04:02:46+00:00",
+   "tags": [
+    "oil"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMzBPZzdCTGVrYWwyTFRrV3NqdXNUQTA5MC14NUpzaWtMbmZqU0QyclA0NzJ0N3NmSDZtNDhqQUsyRUR2d25jVE9Jd3JFTHk4V0pIYmd2Smw3QS1iNDl1TTFtOGtaOHhSblM3Z0dZVFlhUkZ4aHF4WF9nWHhPUW9YWEZrR2hQZm91cTVZUkRWT2FJUW40M1Vpa3pIRzhxVjRzb1JfVk1pWW5JX1R4QUVTTl9GWUg5NXhJRVZyeGZQUFRlWEU1MkRCeHJJd1N3ZTliRldBTG00NXdObHZMaUZyOWJILVZmdHV0eWgyZ2N2bUFSaDlOTTNFamZGYUd0MUl5a3dpY2JEZU9Oa09rSUFr0gGUAkFVX3lxTFBhNmtFOEJaZEtldVJLOW02V2R6anBrb0hsQVdZd2kzMGtWNWw3UUtJeFc3NFpWN0VtdDlRUDRQbEpxWjhxNTJzbmNCS1ozQ3BXYmUtazZiWWYtazh0OUZzaU84a1lqcFcxZ2xpaHIxeTVYVG9PNmV3M05aVGdkekQ2WlE5UmVicnFNSkNRLXdvZ2xFY1BReS1OaUhkbkJFMlFrbHotZU82YXdvRTVJTlZ1Uzd1cWY1TWRPeENlaVJickFlRzMxeS1Eam5yb3dmZERidkVKbGlJTEJCdmFUT3VwZnBqNTJRci1nQVJ6SnBydDdCNmtCT1dXQjdwOUpFRG5zQll3WG1oRTJZMWc1X3NhUzdVdQ?oc=5",
+   "src": "The Economic Times",
+   "t": "2026-12-27T03:59:09+00:00",
+   "tags": [
+    "nifty"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 6",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxUcG5OYUM0eVRSQ25BVmFESjlUR1hSa0pGOUF0LU9GcXB4NTA0dnVhSnBQbDN4UEtqSXQ1eG9zYXhJU2tJeVUzdk5rbG1wRHVXWEI0OXBhZ01UQVhsLWN0YUxxS2N0TkJvSUxRSzhfS1Y2QXFGR0pHb2JmWEx1dXlNSU9yZ0FLcGRVMkxZelFYcVVzQkx3?oc=5",
+   "src": "NDTV Profit",
+   "t": "2026-12-27T03:35:30+00:00",
+   "tags": [
+    "nifty"
    ],
    "tone": "neutral"
   },
@@ -1257,16 +1522,6 @@
    "tone": "neutral"
   },
   {
-   "title": "Gold forecast: XAU/USD undermined by US dollar strength",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
-   "src": "Forex.com",
-   "t": "2026-12-25T08:08:17+00:00",
-   "tags": [
-    "gold"
-   ],
-   "tone": "neutral"
-  },
-  {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcUhsaVd5TDNqd3lySGpoUC1aQm45UFFqOWYzeFliUmpTUkFfNnJ3eTNFTkptUUlqMlUzamRydkJYQkV3T2t1b19BelJDYXl1MkhDZEJzRFhpZ0pJTWhRNTFtTmNmZlhCcTIzd0NvakdfVGF6c0V2bzdYSjhaRHlEbjhDTW9vczV6bEpxT281Q05kcGQ5czRfZkNrTXNCUQ?oc=5",
    "src": "Yahoo Finance",
@@ -1378,16 +1633,6 @@
     "gold"
    ],
    "tone": "bullish"
-  },
-  {
-   "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-   "src": "Reuters",
-   "t": "2026-12-25T05:04:15+00:00",
-   "tags": [
-    "macro"
-   ],
-   "tone": "neutral"
   },
   {
    "title": "Multibagger rewards: 93 stocks more than double in 2026 even as Sensex, Nifty struggle to swing into green",
@@ -2416,255 +2661,6 @@
    "t": "2026-12-24T14:19:17+00:00",
    "tags": [
     "nasdaq"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVdtUDFLZEJ1ZTdfeHZEcEItNVZfaGhLcy1aRzN5S3REZ2RMcVV3X3lESUNUZk1XN3NyNFpFcFJnUVd5aDVyYjhLcVozazVMdlJRdldJRDBtaDhWRjNQd1RPLWQxMEdvVk96OWR1NE5mYkVkUnlPM2xWdFhIZ21sRk44SUVaSEdBNjhqWGJiTVRlelJWSGhRWnBZT3dJVU51OUZoZkgyWHptbllnb2djVHd6RQ?oc=5",
-   "src": "24/7 Wall St.",
-   "t": "2026-12-24T14:18:00+00:00",
-   "tags": [
-    "nasdaq"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Kitco Global Index (KGX) | Track Gold, Silver, Oil, Crypto & More vs. USD",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOcW9GYU10SlVNZHZmYWJjR0JVZWVNRG1SeEk2YmJYRENneU81cHQyWHNrUklpU0o3QjhPbnZqS2JPQzQ3N20yVVg4YXdRU0FuSG9LQ1pxOUR4TGtyQi0zbkN3aE5qM2xLZTY4bWx5ZUdZR1BsdXJaT0YxYXF5SkFDbU5zSHlYYXBHNHNQcWpFNF91eEhnT19oS2gzV0otcVZCMmhKVTE3LTk0SDhMaGMxWTE2eGc2YThEX0RmTDZIdC05cEc2MUQtbS1ZcHh6dDZ2MmVMZE4wYkd3SGhsNXA3aWNMUFVvc1o2VnF6QzQzbzNkcXJFUzVoSTZoOVc3WUNZUHBCaTN0R3F0Z3Z0aDA1bGF1amROS0lnMmh4dWRTV192Q0M4NVcydVZhUVA?oc=5",
-   "src": "Kitco",
-   "t": "2026-12-24T14:12:00+00:00",
-   "tags": [
-    "gold",
-    "silver",
-    "oil",
-    "btc"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Just 0.2% of investors drive over 80% of NSE cash market turnover",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDhUc3ZfQ0hZN1hUd2c0V3dmY3NJRWFPMVJnc3ZQQ0phSUo3VGZqbEJzTWxjeVRNLTlKaEJIQS1PZ1R6d196aEdlX1ZEOFAtRVhCMUpaeGhQOGhnQXhpdVBXQjQtNXdkdFNFSjFzdmxHeTZmLTJXaG4zaDJGU21MTEl5czhBMXJwcndpNVRySTRmY1hfUVNRUTJpRzlBWnVwb0Z4WEdEVE1zSDVVMHo3RV94dzMxNzNsRWxfT3NFejRlZ1V0eWFEMHRn0gHPAUFVX3lxTFBZR1ZZM0J2Yy1jaVBRSFcxTnBoWGZuOU9zaHY4QmZlR0VsdURPdDdITk1sSlZPWHRMX2tRekZLUVRJZFFiZTA5cnJBU0F2MV9GM3dzeEx2WFc5MWRuUm1lR040Z1RMc0lLdmlnNkVnVDZ4bnJ6WkVlV1Y1YWdMX2J0OThscG9EcnlGaWVQY043bV94OE5VQllzNmRiblZsYlpYSDktcWRibWt2VDNpdmpWVGRja1JiXzRBSWRQRk5faVN0YTg5RFdQcmtSWURGRQ?oc=5",
-   "src": "Business Standard",
-   "t": "2026-12-24T14:02:00+00:00",
-   "tags": [
-    "nifty"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "2026 Crypto vs. Stocks Scorecard: What $1,000 in BTC, ETH, XRP, DOGE, SPY, QQQ, Gold Is Worth Now",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdXJ1bW42WEVrb0pHT1dwTE5jckhIQnl3aXhPRXhlSXFST2dJMG5ydEJ5cUJUWGJSNHdFN1FQd0tWLUpyVDBGYnRlcU56VTJydkFIVm1DOTNCU1B3azMzeUdZNTBNVTY2ODVfa2NWcEFvNngxd0E4UGFtcDRtMU9SaXEzVmdkVjlyLXZhVXpjdUVlTzhzOXRNUTJUUVlXQnJqcHRRNkdjMmxJUXl4dFJ1MHMxSDdvb3dBXzhYbFpOZk9tYUViemVjc1E1c0dNOFBfWmRxOWVBa1VObE51R1lMaGNfZw?oc=5",
-   "src": "Benzinga",
-   "t": "2026-12-24T14:00:06+00:00",
-   "tags": [
-    "gold",
-    "btc"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Forecast: Fade Rallies as Real Yields Remain Positive",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOci1faUpGUDV3cURlTmlFX05uaXZUSWg2OWhRMGpLSXdnLWNKVXUtMWR6YmZzemVlcm1PU1c3c19xVzJSRDQ2c3FNM1VhTkRyUWdRQmJpNnFZMEY1dnBNeGdjQXRiTlFSVkd1T1pfUGUzcnNNOTBuVHZkbkdicDEyMU9SblpvWDN2N0NqRkdoYmZnN2ZZazNHb3dWMXI1dHh2dmdPSTZXSklRZlYt?oc=5",
-   "src": "FXEmpire",
-   "t": "2026-12-24T13:58:49+00:00",
-   "tags": [
-    "gold"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
-   "src": "Kitco",
-   "t": "2026-12-24T13:54:45+00:00",
-   "tags": [
-    "gold",
-    "silver"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "src": "CNBC",
-   "t": "2026-12-24T13:43:10+00:00",
-   "tags": [
-    "btc"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Uzbek president fires state oil and gas company head as fuel runs short",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5",
-   "src": "Reuters",
-   "t": "2026-12-24T13:42:20+00:00",
-   "tags": [
-    "oil"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "US Stock Market live: US stocks rise on trade optimism, megacap gains ahead of Christmas",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
-   "src": "Economic Times",
-   "t": "2026-12-24T13:40:23+00:00",
-   "tags": [
-    "spx"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "What's Going On With Microsoft Stock Thursday?",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1gxTURLY3dhYVg4bkl2NWdFbXNCMnhtOFVWZVlPOFRuay1uRXRpY19kMHNibGhNTFoxMGVyaGdkRUFCS29rNUp5UmQ4T2IyQkRyVlhpZlNCWkdJUGN0bFFzOUlMSUdLLWZmdlpuWVlXRE9HRTJvZHE5SC1PVmQ1OGV2U2ZqaG91QWtuV2lORGpScEVsWVBVQTVsZFpwblJheGZfT1pfNndPTkE?oc=5",
-   "src": "Benzinga",
-   "t": "2026-12-24T13:36:09+00:00",
-   "tags": [
-    "nasdaq"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
-   "src": "Benzinga",
-   "t": "2026-12-24T13:35:00+00:00",
-   "tags": [
-    "spx",
-    "nasdaq"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "RBI sells net $23.8B in forex market in October",
-   "url": "https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862",
-   "src": "Investing.com",
-   "t": "2026-12-24T13:32:59+00:00",
-   "tags": [
-    "nifty"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
-   "url": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
-   "src": "Investing.com",
-   "t": "2026-12-24T13:14:44+00:00",
-   "tags": [
-    "macro"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5",
-   "src": "FXStreet",
-   "t": "2026-12-24T13:08:13+00:00",
-   "tags": [
-    "gold",
-    "macro"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "ES_F (E-Mini S&P 500) developing a five-wave structure from the 6923.39 low",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3Vqa0p4UWNBMXBGdDFlNU8teE01NVZORmlsYktvS2otd3M0N0VKSy1yUHQtZWNHWUxjVzgwYzR2ODFmNnNpcVc1Q3VKQlVqN0NudmQ5SUJvNVFhbFFxNThMQ2FSVVEwNzBNYTdQUWg2clFwUzRKbkdtRVQ1Ym9ydmdDWGl1MGozdFZmeVNpUGhuajZmdWlKYnlqVk5IbENGazZwSFRiMVJGSk5ZcnRBQzRfYlY?oc=5",
-   "src": "FXStreet",
-   "t": "2026-12-24T13:07:48+00:00",
-   "tags": [
-    "spx"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Is the S&P 500’s H2 2026 correction a springboard for a double-digit year ahead?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRmVhOURLNlF3ems5Y05pZFhNQjZsbjhDbVE1MUthaEQ4eFh5YTRXbUxMc0ZpRkFxT3oxS3l5ZDBxWVQ3bFJjOXdBSVd6NzNLRi1VaDA2d3J1M0RFalhqa2FZNlE0TmwycEdXdXZiOEoyZm15blpPSzNBSC1ycWg3dFlzUmEwVlc5cVRnRlBDQUplWTFhOUt5N1pXUXRQZ0daamlleFpfdzdoeWRTUmI5Q3pWUGJoSTUzbXN4Xw?oc=5",
-   "src": "FXStreet",
-   "t": "2026-12-24T13:04:30+00:00",
-   "tags": [
-    "spx"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHBfMVVmZS1IeUtnYng1ek9vVDA3eWdsMWtNN3lFQlZ5emNtU0Y1bFZqY09HUFB3Mm9reGxkTkNVUmlWWVRUSDJTRW9fLVlpU2Z2REVUODIwd2NuTHlYQlo5eUpDZVc5Z2gzR0VSMHM1WTVfQ0lZSnloaklmYUNMRGxKcktHMURjc3lkaEVRNXU2MG1xSG1jcE1jbkRBdmNodHFubU9PazFzaDdQbUZsMjBlVQ?oc=5",
-   "src": "FXStreet",
-   "t": "2026-12-24T12:35:41+00:00",
-   "tags": [
-    "oil",
-    "macro"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold News: Spot Gold Buyers Return, but Firm Yields Test the Rally",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdkJsUWp6ZWVTNHJvN09mVmRPQ3d5enQ2ejJJMW1TNGNjTUZzbWRQUUI5aGd4eWJlTlBZVUx0M25rSTBOUXhadWJLX1FGd3FZM1hPbHl5TnpUel9NeFVxcC0xeUN6R293UWcySTRSRlRuX1Z5Q2FTOUhVMFJYY0R1M0VUZ1N6Zkx2VHExSXNqVEtrN29aR0JiVXVZRk0tRmMtdGNNREVFVXZlZkEta1JjRmJTSGcxdw?oc=5",
-   "src": "FXEmpire",
-   "t": "2026-12-24T12:35:34+00:00",
-   "tags": [
-    "gold"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "What's Going On With Apple Stock Thursday?",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWh5S1V6dUFjWTNjejdraC1VLTFpbEJiaUFLU2ttaWJ5VTdibW93TGRHcl9pZy1VR0hBYzBja2hjSHRrTzM0SlV2d2t2LVJVQVdCRnh2UklKeGVyNzl0dGVhRVl2VXN6TWdmbW1HeEZPLXEyam9HVm1fYzJLdDl6RzBmNmM4T2tVS3FhVFRjYUZrRW1TUXhuOE5XWE50emY3WTY2eXJR?oc=5",
-   "src": "Benzinga",
-   "t": "2026-12-24T12:35:05+00:00",
-   "tags": [
-    "nasdaq"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Bitcoin holds near $48K as inflation and ETF outflows weigh on Santa rally hopes; options expiry may fuel",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPTDFCeVlaX0xRYldKcXJtdUxvTzF5ZTcwOGxJLXBJOWR5dmZEcy16MEQ5d1B1OGpMUENyMVdIUHNWRTQtQk1UNDdPZVVNaWxTMzhNQ3FPUWlMRnhkSDY3OFJ5X3ZnY1kzYUpHUWx5TDhOMUxDZElJcGVWWm53VjhXUHpxQWdfLTZNRHlWVDZFcDlsY25DemkzejQ2VHJ3NTROZEZrdUQ1cnl1Q25ONE1RbTNXcVBlbGxyRm54amZCXzdsTjNqT0g2WFVMQ1NnWFVUNVg5d01zdUtQbG9nX1JNUktXNEtwTC1VVXlGR2FnMnpyeThxMm9BQ09IMjJ5dWtCMjA4TmRZV1BUQWFKb0tzNW1rMDdUd3h1UnpxOVEtTjVLS1VCaHNEU0pDTdIBsAJBVV95cUxOc2pHVGQwcENHNVljMlBwenZURDlnV3Z4UHduN0sxUURUeHFqQ2hieEFscmotSzI4T00xVFlJc2Z0Q0Nia2g4OS12c2FseTJKaW1zUE1NUmY3X3pyTkdEYl84MUpVQzJza3RoSjFSdGhQWmZlS2lOWDgzY2lISUdyMjl0NG91S2dBc3hlMWxPdS02ZEF4OFNJSVFxc1l3OEt2U01pR01JOV9qY2JYQUdEeWI5N2pzM0JJa0tsSTBiaFRBdTlaTk9MTzVxRGw1NmRDcEtTWFRudHJhTEdxdWdsMUxvbWZoc0RWd3VhSlFpTG9FUy1NaGRTWTlpbTVwMEd4UzY1UG1sblBKX3E2emtDN25DZGcyUzRIenpmU0tDSVNuMkc2S0diMHU0MW5VNk11?oc=5",
-   "src": "The Economic Times",
-   "t": "2026-12-24T12:29:18+00:00",
-   "tags": [
-    "btc",
-    "macro"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "AI-driven inflation, Fed policy are key 2027 wild cards: Fort Washington Investment Advisors' Carter",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTExaVGVma0MyaDJOUF8ybVQwN1JXeW1sTzgtOHY2TTZNYjJGM3dGZG42SjhnNl9DTDlDMk1GOXV1SVhSaXlaMFFiYjRIM1FDcGtTNWJDQ2xOY3NHYlo2bjFBcS13RU5SUG9fLW51WXpYNTY4SUtCMlhEaUI5NnpZYzUtVzVwTE5DT2FxWVdKazlJRTUzMnRreE02QUdSV1lnUWI2TmZZbTNhLXFfenZVeWtJRHNhc3VNZVpaMVg1RTA3ekdOcUV4RFhZaUtHbVE1ZGNXbDdQcw?oc=5",
-   "src": "CNBC",
-   "t": "2026-12-24T12:27:00+00:00",
-   "tags": [
-    "macro"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "India bonds post first weekly loss in three on oil spike",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
-   "src": "Economic Times",
-   "t": "2026-12-24T12:25:00+00:00",
-   "tags": [
-    "oil"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Is the stock market open on Christmas Eve 2026? NYSE, Nasdaq and US bond market trading hours and when Wal",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYUlDMTFXZ2FSRGNsRDhnLU9tbGYtN1o3ZEkzRTVWYkJ1b2dvSVN0Z3FRQ2NnYzhxU0NoWHl5TE9LMzFmN1dvNVJmLVI5eVZEdVNqSGYxbVVqTXZQa3RWOGlzSFM2bkNVaDRRV21IUnRBbVgtZ0hXZk1TaUhVUWdOUGFtZG5GU1lndjJ4UVhocy11YjhpdUFqSzEybTBjLTFiMVJhXzN2aktOLXhlZXJlZU9DOHh0NWJiVWJVZXZ2YWxncUc5X2RJYjNYQTE2aDA3OVFPSlEtd1FnbzEwVm5hdVhsU041WEpuQjFJR0IzWTNJd9IB9wFBVV95cUxNSUhZSTI0NktEYmZDcko2OVdIVnZESnc4c3M5RENCUTRlYmtnS0RQVGhvMUdGMWd1dVUyTjZQTG91S2lXek1OYzJHWHM4YjhtTHY5alVRMG9OMVhUcUY0bEc1eU12S1ZUcVZpNGoyQ25OaHhid3FHNXI0U0djcEtzXzV1UlBfbHg1bnp4VzB5dnhlZUp5ZkVxbUhtTjdOU1RTMktYV1RJM3B2ZUc2MHNqeWdWNG9NLVpZMFM1aHhkLVVNZ3Z1UFBVZTFmR09RQ1RLTmd5LUhVWDdidjJxZWdrMEQxc25rUFJZS1FDNkNsdEhGTUN1QWVF?oc=5",
-   "src": "The Economic Times",
-   "t": "2026-12-24T12:14:17+00:00",
-   "tags": [
-    "nasdaq"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHVRS3BYR0tweUtoMTZIa2I2MmNBS002ZnRMU2xYWEU3VTVkRFRxTWZaeFBBUXRESnliNGZoMjhTWmdWc0lmd0ZWdWd3WVdVbi14MDVKUEZMak5XUjIwZTFmRDBaLWQ1QXhWTlRmaHBmdmxTUWZXSnBnUUVvQnNQVXRVcE1abURmUTFuS1Qxc1R6ck5kLWFIdUxxOGdRWGtQemwweXB2UnZrdw?oc=5",
-   "src": "24/7 Wall St.",
-   "t": "2026-12-24T12:13:00+00:00",
-   "tags": [
-    "macro"
    ],
    "tone": "neutral"
   }
